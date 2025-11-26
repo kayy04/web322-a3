@@ -1,0 +1,35 @@
+<%- include("partials/header") %>
+<!DOCTYPE html>
+<html lang="en" data-theme="dim">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <link href="/css/main.css" rel="stylesheet">
+</head>
+<body class="bg-base-200 min-h-screen">
+  <%- include('partials/navbar') %>
+
+  <div class="hero min-h-screen bg-base-300">
+    <div class="hero-content text-center">
+      <div class="max-w-md">
+        <h1 class="text-5xl font-bold text-primary">About Me</h1>
+        <p class="py-6">Hi, I'm UMME QULSUM KHAN!</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mx-auto p-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <img src="https://placehold.co/400" alt="My Photo" class="rounded-lg shadow-xl">
+      <div>
+        <h2 class="text-3xl font-bold">My Story</h2>
+        <p class="py-2">I'm a student at Seneca College, taking WEB322.</p>
+        <p class="py-2">I love coding, learning about climate solutions, and building cool websites!</p>
+        <p class="py-2">This project uses Tailwind CSS, DaisyUI, EJS, and Express.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+<%- include("partials/footer") %>

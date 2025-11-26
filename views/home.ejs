@@ -1,0 +1,72 @@
+<%- include("partials/header") %>
+<!DOCTYPE html>
+<html lang="en" data-theme="dim">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Solutions</title>
+  <link href="/css/main.css" rel="stylesheet">
+</head>
+<body class="bg-base-200 min-h-screen">
+  <%- include('partials/navbar') %>
+
+  <!-- HERO SECTION -->
+  <div class="hero min-h-screen bg-base-300">
+    <div class="hero-content text-center">
+      <div class="max-w-md">
+        <h1 class="text-5xl font-bold text-primary">Save the Planet!</h1>
+        <p class="py-6">Explore real climate solutions from Project Drawdown.</p>
+        <a href="/solutions/projects" class="btn btn-primary btn-lg">Explore Projects</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 PROJECT CARDS -->
+  <div class="container mx-auto p-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- CARD 1 -->
+      <div class="card bg-base-100 shadow-xl">
+        <figure>
+          <img src="https://drawdown.org/sites/default/files/solutions/solution_farmlandrestoration01.jpg" alt="Farmland" class="h-48 w-full object-cover">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Abandoned Farmland Restoration</h2>
+          <p>Restoring degraded land to grow food and store carbon.</p>
+          <div class="card-actions justify-end">
+            <a href="/solutions/projects/1" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card bg-base-100 shadow-xl">
+        <figure>
+          <img src="https://drawdown.org/sites/default/files/solutions2020/solution_alternativecement02.jpg" alt="Cement" class="h-48 w-full object-cover">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Alternative Cement</h2>
+          <p>Low-carbon cement reduces construction emissions.</p>
+          <div class="card-actions justify-end">
+            <a href="/solutions/projects/2" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card bg-base-100 shadow-xl">
+        <figure>
+          <img src="https://drawdown.org/sites/default/files/solutions2020/solution_seafloorprotection.jpg" alt="Seafloor" class="h-48 w-full object-cover">
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Seafloor Protection</h2>
+          <p>Protecting ocean floors stores massive carbon.</p>
+          <div class="card-actions justify-end">
+            <a href="/solutions/projects/30" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+<%- include("partials/footer") %>
